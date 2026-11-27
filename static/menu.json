@@ -1,48 +1,48 @@
 {
+	"Salads": {
+		"items": [
+			{
+				"name": "Salmon Salad",
+				"description": "Fresh, flaky salmon served atop a bed of mixed greens, garnished with citrus segments and a light, tangy dressing.",
+				"price": "R180"
+			},
+			{
+				"name": "Greek Salad",
+				"description": "A classic Mediterranean salad with crisp cucumbers, juicy tomatoes, red onions, Kalamata olives, and crumbled feta cheese, dressed in a zesty olive oil and herb vinaigrette.",
+				"price": "R150"
+			},
+			{
+				"name": "Biltong Salad with Fig and Blue Cheese",
+				"description": "A gourmet salad combining traditional South African biltong with sweet figs and tangy blue cheese, creating a perfect balance of flavors.",
+				"price": "R180"
+			},
+			{
+				"name": "Biltong Salad with Fig and Feta Cheese",
+				"description": "A delightful salad featuring biltong, sweet figs, and creamy feta cheese, offering a unique blend of textures and tastes.",
+				"price": "R180"
+			},
+			{
+				"name": "Medium Table Salad",
+				"description": "A generous sharing salad perfect for a group, packed with fresh ingredients and vibrant flavors.",
+				"price": "R295"
+			},
+			{
+				"name": "Avocado (Optional)*",
+				"description": "Creamy, ripe avocado that can be added to any dish to enhance its richness and nutritional value.",
+				"price": "SQ"
+			}
+		]
+	},
 	"Soup": {
 		"items": [
 			{
 				"name": "Biltong and Mushroom Soup",
 				"description": "A hearty South African-inspired soup featuring tender biltong (dried, cured meat) and earthy mushrooms, blended to create a rich and comforting starter.",
-				"price": "R105"
+				"price": "R110"
 			},
 			{
 				"name": "Soup of the Day*",
 				"description": "Chef's daily special soup, crafted using fresh, seasonal ingredients and served piping hot.",
-				"price": "SQ"
-			}
-		]
-	},
-	"Salads": {
-		"items": [
-			{
-				"name": "Greek Salad",
-				"description": "A classic Mediterranean salad with crisp cucumbers, juicy tomatoes, red onions, Kalamata olives, and crumbled feta cheese, dressed in a zesty olive oil and herb vinaigrette.",
-				"price": "R130"
-			},
-			{
-				"name": "Salmon Salad",
-				"description": "Fresh, flaky salmon served atop a bed of mixed greens, garnished with citrus segments and a light, tangy dressing.",
-				"price": "R170"
-			},
-			{
-				"name": "Biltong Salad with Fig and Blue Cheese",
-				"description": "A gourmet salad combining traditional South African biltong with sweet figs and tangy blue cheese, creating a perfect balance of flavors.",
-				"price": "R165"
-			},
-			{
-				"name": "Biltong Salad with Fig and Feta Cheese",
-				"description": "A delightful salad featuring biltong, sweet figs, and creamy feta cheese, offering a unique blend of textures and tastes.",
-				"price": "R165"
-			},
-			{
-				"name": "Medium Salad (Serves 3)",
-				"description": "A generous sharing salad perfect for a group, packed with fresh ingredients and vibrant flavors.",
-				"price": "R250"
-			},
-			{
-				"name": "Avocado (Optional)*",
-				"description": "Creamy, ripe avocado that can be added to any dish to enhance its richness and nutritional value.",
 				"price": "SQ"
 			}
 		]
@@ -52,27 +52,27 @@
 			{
 				"name": "Parma Ham with Melon and Feta",
 				"description": "A classic Italian-inspired appetizer featuring delicate Parma ham, sweet melon, and crumbled feta cheese for a refreshing start to your meal.",
-				"price": "R110"
+				"price": "R115"
 			},
 			{
 				"name": "Beef Carpaccio with Capers and Parmesan",
 				"description": "Thinly sliced raw beef fillet, dressed with capers, shaved Parmesan, and a drizzle of olive oil, creating a delicate and sophisticated starter.",
-				"price": "R120"
+				"price": "R150"
 			},
 			{
 				"name": "Beetroot Carpaccio*",
 				"description": "Thinly sliced beetroot arranged artfully served with Mandarin and Pecan Nut Praline, dressed with a light vinaigrette and garnished with herbs, offering a vibrant and earthy appetizer.",
-				"price": "R90"
+				"price": "R105"
 			},
 			{
 				"name": "Avocado and Shrimp with Piquant Cocktail Sauce",
 				"description": "Creamy avocado paired with succulent shrimp, served with a zesty and tangy cocktail sauce for an exciting flavor profile.",
-				"price": "R145"
+				"price": "R165"
 			},
 			{
 				"name": "Steak Tartare",
 				"description": "Classic raw beef fillet prepared with capers, onions, Dijon mustard, black pepper, and olive oil, offering a bold and traditional appetizer for adventurous diners.",
-				"price": "R140"
+				"price": "R175"
 			}
 		]
 	},
@@ -81,52 +81,47 @@
 			{
 				"name": "Duck Springroll with Berry Confit",
 				"description": "Crispy springroll filled with tender duck meat, served with a sweet and tangy berry confit for a delightful combination of textures.",
-				"price": "R115"
+				"price": "R120"
 			},
 			{
 				"name": "Fried Haloumi Cheese and Chorizo",
 				"description": "Crispy fried haloumi cheese paired with spicy chorizo, creating a rich and indulgent starter with Mediterranean flair.",
-				"price": "R120"
+				"price": "R130"
 			},
 			{
 				"name": "Snails Sizzling in Creamy Garlic Butter",
 				"description": "Traditional escargot prepared in a rich, aromatic garlic butter sauce, served sizzling hot.",
-				"price": "R120"
+				"price": "R130"
 			},
 			{
 				"name": "Chicken Livers with Separate Peri-Peri",
 				"description": "Tender chicken livers cooked to perfection, served with a side of spicy peri-peri sauce for those who enjoy a bit of heat.",
-				"price": "R105"
-			},
-			{
-				"name": "Winelands Camembert with Cranberry Sauce",
-				"description": "Creamy Camembert cheese from the wine region, served with a sweet and tart cranberry sauce.",
 				"price": "R110"
 			},
 			{
-				"name": "Brie Cheese Wrapped in Phyllo Pastry with Fig Preserve",
-				"description": "Soft Brie cheese encased in crispy phyllo pastry, accompanied by sweet fig preserve for a luxurious appetizer.",
-				"price": "R110"
+				"name": "Camembert Cheese with Cranberry Sauce",
+				"description": "Creamy Camembert cheese served with a sweet and tart cranberry sauce.",
+				"price": "R120"
 			},
 			{
 				"name": "Crumbed Mushrooms Stuffed with Feta and Peppadew",
 				"description": "Crispy crumbed mushrooms filled with creamy feta and tangy peppadew peppers, offering a delightful vegetarian starter.",
-				"price": "R110"
+				"price": "R120"
 			},
 			{
 				"name": "Smoked Snoek Wrapped in Phyllo with Maroela Reduction",
 				"description": "Traditional South African smoked snoek fish wrapped in crispy phyllo pastry, served with a unique Maroela (Marula) fruit reduction.",
-				"price": "R110"
+				"price": "R115"
 			},
 			{
 				"name": "Calamari Starter",
 				"description": "Tender calamari prepared in your choice of lemon butter, garlic butter, or spicy peri-peri sauce.",
-				"price": "R120"
+				"price": "R140"
 			},
 			{
 				"name": "Calamari Portuguesa",
 				"description": "Calamari grilled with garlic, chilli, and olive oil in the traditional Portuguese style, offering a zesty and flavorful seafood starter.",
-				"price": "R120"
+				"price": "R140"
 			}
 		]
 	},
@@ -135,42 +130,42 @@
 			{
 				"name": "Rump (300g)",
 				"description": "A classic cut of beef, known for its robust flavor and tender texture, perfectly grilled to your preference.",
-				"price": "R270"
+				"price": "R290"
 			},
 			{
 				"name": "Sirloin (300g)",
 				"description": "A premium beef cut that offers a balance of tenderness and rich, meaty flavor, expertly prepared on the grill.",
-				"price": "R270"
-			},
-			{
-				"name": "Sirloin on the Bone (500g)",
-				"description": "A substantial sirloin steak cooked with the bone in, enhancing its natural flavors and juiciness.",
-				"price": "R395"
+				"price": "R290"
 			},
 			{
 				"name": "Fillet (200g)",
 				"description": "The most tender cut of beef, known for its buttery texture and mild flavor, carefully grilled to preserve its delicate nature.",
-				"price": "R260"
+				"price": "R290"
 			},
 			{
 				"name": "Fillet (250g)",
 				"description": "A slightly larger portion of the most tender beef cut, perfect for those with a heartier appetite.",
-				"price": "R310"
-			},
-			{
-				"name": "T-Bone (800g)",
-				"description": "A substantial steak featuring both tenderloin and strip steak, offering two distinct textures and flavors in one impressive cut.",
-				"price": "R450"
-			},
-			{
-				"name": "Spare Ribs",
-				"description": "Succulent pork spare ribs, slow-cooked to fall-off-the-bone tenderness.",
 				"price": "R330"
+			},
+			{
+				"name": "T-Bone (750g)",
+				"description": "A substantial steak featuring both tenderloin and strip steak, offering two distinct textures and flavors in one impressive cut.",
+				"price": "R480"
+			},
+			{
+				"name": "Sirloin on the Bone (500g)",
+				"description": "A substantial sirloin steak cooked with the bone in, enhancing its natural flavors and juiciness.",
+				"price": "R399"
 			},
 			{
 				"name": "Ladies Spare Ribs",
 				"description": "A smaller portion of our succulent pork spare ribs, slow-cooked to fall-off-the-bone tenderness.",
-				"price": "R290"
+				"price": "R310"
+			},
+			{
+				"name": "Spare Ribs",
+				"description": "Succulent pork spare ribs, slow-cooked to fall-off-the-bone tenderness.",
+				"price": "R350"
 			}
 		]
 	},
@@ -207,7 +202,7 @@
 				"price": "R40"
 			},
 			{
-				"name": "Café de Paris – Herb Butter Cheese",
+				"name": "Café de Paris – Herb Butter",
 				"description": "A classic French-style sauce featuring a blend of herbs and butter, creating a rich and aromatic complement to grilled meats.",
 				"price": "R40"
 			},
@@ -221,38 +216,38 @@
 	"Venison": {
 		"items": [
 			{
-				"name": "Venison Fillet with Black Cherry and Red Wine Reduction",
-				"description": "Tender venison fillet served with a luxurious sauce combining the sweetness of black cherries and the depth of red wine.",
-				"price": "SQ"
-			},
-			{
 				"name": "European Wild Boar with Wholegrain Mustard Cream Sauce",
 				"description": "Succulent wild boar meat paired with a creamy wholegrain mustard sauce, offering a rustic and flavorful dining experience.",
-				"price": "R290"
-			},
-			{
-				"name": "Gemsbok Schnitzel",
-				"description": "Crumbed loin of gemsbok (oryx) served with a rich red wine, bacon, and mushroom sauce, showcasing a unique South African game meat.",
-				"price": "R280"
+				"price": "R320"
 			},
 			{
 				"name": "Eland Stew",
 				"description": "A hearty stew featuring tender eland meat, slow-cooked to perfection with a blend of herbs and spices.",
-				"price": "R280"
+				"price": "R310"
+			},
+			{
+				"name": "Gemsbok Schnitzel",
+				"description": "Crumbed loin of gemsbok (oryx) served with a rich red wine, bacon, and mushroom sauce, showcasing a unique South African game meat.",
+				"price": "R295"
 			}
 		]
 	},
 	"Special Grills": {
 		"items": [
 			{
-				"name": "Sirloin Togetherness",
-				"description": "A well-matured sirloin served with a creamy red wine, bacon, and mushroom sauce, perfect for sharing.",
-				"price": "R305"
-			},
-			{
 				"name": "Sirloin Jack Daniels",
 				"description": "Sirloin steak prepared with a distinctive Jack Daniels whiskey-infused bacon marmalade, offering a bold and unique flavor profile.",
-				"price": "R305"
+				"price": "R340"
+			},
+			{
+				"name": "Between the Sheets",
+				"description": "A decadent fillet topped with shrimps, asparagus, mushrooms, and a creamy pepper and Fontina cheese sauce.",
+				"price": "R390"
+			},
+			{
+				"name": "Fillet Haloumi",
+				"description": "Fillet served with haloumi cheese and a mixed berry and red wine reduction, offering a perfect balance of flavors.",
+				"price": "R340"
 			},
 			{
 				"name": "Fillet Atlantis",
@@ -260,19 +255,9 @@
 				"price": "SQ"
 			},
 			{
-				"name": "Fillet Rossini",
-				"description": "Classic fillet topped with rich chicken liver and red wine sauce, inspired by the famous French culinary tradition.",
-				"price": "R340"
-			},
-			{
-				"name": "Between the Sheets",
-				"description": "A decadent fillet topped with shrimps, asparagus, mushrooms, and a creamy pepper and Fontina cheese sauce.",
-				"price": "R360"
-			},
-			{
-				"name": "Fillet Haloumi",
-				"description": "Fillet served with haloumi cheese and a mixed berry and red wine reduction, offering a perfect balance of flavors.",
-				"price": "R320"
+				"name": "Veal Schnitzel",
+				"description": "Tender veal coated in crispy breadcrumbs, served with your choice of cheese or mushroom sauce for a classic European dish.",
+				"price": "R295"
 			},
 			{
 				"name": "Lamb of the Day",
@@ -282,46 +267,17 @@
 			{
 				"name": "Lamb Curry",
 				"description": "A mild and fragrant lamb curry, featuring tender meat in a well-balanced, aromatic sauce.",
-				"price": "R310"
+				"price": "R340"
 			},
 			{
 				"name": "Oxtail",
 				"description": "Slow-cooked oxtail braised in red wine, flavored with herbs and gremolata, offering a rich and comforting dish.",
-				"price": "R310"
-			},
-			{
-				"name": "Veal Schnitzel",
-				"description": "Tender veal coated in crispy breadcrumbs, served with your choice of cheese or mushroom sauce for a classic European dish.",
-				"price": "R285"
+				"price": "R340"
 			}
 		]
 	},
-	"Poultry": {
+	"Vegan Meals": {
 		"items": [
-			{
-				"name": "Spring Chicken",
-				"description": "Tender spring chicken available in two classic preparations: delicate lemon butter or spicy peri-peri.",
-				"price": "R230"
-			},
-			{
-				"name": "Chicken Schnitzel",
-				"description": "Crispy crumbed chicken served with your choice of cheese or mushroom sauce, a classic comfort food.",
-				"price": "R215"
-			},
-			{
-				"name": "Duck Fuji",
-				"description": "Elegant duck dish featuring a delightful combination of lychees, cherries, and mandarin orange slices, creating a sweet and savory experience.",
-				"price": "R275"
-			}
-		]
-	},
-	"Vegetarian and Vegan": {
-		"items": [
-			{
-				"name": "Potato Curry",
-				"description": "A hearty vegetarian curry featuring tender potatoes in a rich, aromatic sauce.",
-				"price": "R200"
-			},
 			{
 				"name": "Mushroom Stroganoff",
 				"description": "A creamy vegetarian dish with exotic mushrooms simmered in coconut cream, offering a luxurious plant-based option.",
@@ -339,22 +295,46 @@
 			}
 		]
 	},
+	"Poultry": {
+		"items": [
+			{
+				"name": "Spring Chicken",
+				"description": "Tender spring chicken available in two classic preparations: delicate lemon butter or spicy peri-peri.",
+				"price": "R250"
+			},
+			{
+				"name": "Chicken Schnitzel",
+				"description": "Crispy crumbed chicken served with your choice of cheese or mushroom sauce, a classic comfort food.",
+				"price": "R230"
+			},
+			{
+				"name": "Duck Fuji",
+				"description": "Elegant duck dish featuring a delightful combination of lychees, cherries, and mandarin orange slices, creating a sweet and savory experience.",
+				"price": "R295"
+			}
+		]
+	},
 	"Seafood": {
 		"items": [
 			{
+				"name": "Sole Belle Meuniere",
+				"description": "Delicate sole fish grilled to perfection and served with a classic lemon butter sauce.",
+				"price": "SQ"
+			},
+			{
+				"name": "Sole Pachas",
+				"description": "Sole fish served with shrimps, asparagus and mushroom in a creamy white wine sauce.",
+				"price": "SQ"
+			},
+			{
 				"name": "Kingklip Belle Meuniere",
 				"description": "Grilled kingklip fish served with classic lemon butter, highlighting the delicate flavor of this South African favorite.",
-				"price": "R315"
+				"price": "R330"
 			},
 			{
 				"name": "Kingklip Pachas",
 				"description": "Kingklip accompanied by shrimps, mushrooms, and asparagus in a creamy white wine sauce, offering a luxurious seafood experience.",
-				"price": "R365"
-			},
-			{
-				"name": "Kingklip Curry Shrimp",
-				"description": "A mild coconut cream curry featuring kingklip and shrimp, providing a gentle and flavorful seafood dish.",
-				"price": "R365"
+				"price": "R395"
 			},
 			{
 				"name": "Norwegian Salmon",
@@ -364,12 +344,12 @@
 			{
 				"name": "Calamari",
 				"description": "Tender calamari available in lemon butter, garlic butter, or spicy peri-peri preparations.",
-				"price": "R245"
+				"price": "R280"
 			},
 			{
 				"name": "Calamari Portuguesa",
 				"description": "Calamari grilled in garlic, chilli, and olive oil, prepared in the traditional Portuguese style.",
-				"price": "R245"
+				"price": "R280"
 			},
 			{
 				"name": "Prawns",
@@ -380,45 +360,20 @@
 				"name": "Seafood Combo",
 				"description": "A customizable seafood platter – ask your host to create a combination of seafood delights tailored to your preferences.",
 				"price": "SQ"
-			},
-			{
-				"name": "Sole Belle Meuniere",
-				"description": "Delicate sole fish grilled to perfection and served with a classic lemon butter sauce.",
-				"price": "SQ"
-			},
-			{
-				"name": "Sole Pachas",
-				"description": "Sole fish served with shrimps, asparagus and mushroom in a creamy white wine sauce.",
-				"price": "SQ"
 			}
 		]
 	},
 	"Desserts": {
 		"items": [
 			{
-				"name": "Apple Crumble",
-				"description": "A classic dessert featuring warm, spiced apples topped with a crispy, buttery crumble, served with a scoop of vanilla ice cream.",
-				"price": "R105"
-			},
-			{
-				"name": "Amarula Ice-Cream",
-				"description": "Creamy ice cream infused with the rich, caramel-like flavor of Amarula liqueur, a South African specialty.",
-				"price": "SQ"
-			},
-			{
-				"name": "Chocolate Brownie",
-				"description": "A decadent, fudgy chocolate brownie that's crisp on the outside and delightfully gooey on the inside.",
-				"price": "R105"
-			},
-			{
-				"name": "Oreo Ice-Cream",
-				"description": "Creamy vanilla ice cream loaded with chunks of classic Oreo cookies, perfect for chocolate lovers.",
-				"price": "SQ"
-			},
-			{
 				"name": "Caramel Crème Brûlée",
 				"description": "A classic French dessert with a silky smooth caramel custard and a perfectly caramelized sugar crust.",
 				"price": "R99"
+			},
+			{
+				"name": "Chocolate Brownie with Oreo Ice-Cream",
+				"description": "A decadent, fudgy chocolate brownie that's crisp on the outside and delightfully gooey on the inside, served with Oreo ice-cream.",
+				"price": "R110"
 			},
 			{
 				"name": "Baked Cheesecake",
@@ -433,12 +388,12 @@
 			{
 				"name": "Italian Kisses",
 				"description": "Delicate Italian-style dessert cookies, light and sweet, perfect for ending your meal on a delicate note.",
-				"price": "R100"
+				"price": "R105"
 			},
 			{
 				"name": "Ice-Cream and Bar One Sauce",
 				"description": "Creamy ice cream drizzled with rich Bar One chocolate sauce, a indulgent treat for chocolate enthusiasts.",
-				"price": "R95"
+				"price": "R99"
 			},
 			{
 				"name": "Dessert of the Day",
