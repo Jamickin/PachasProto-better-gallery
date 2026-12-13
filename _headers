@@ -18,3 +18,6 @@
 
 /favicon.webp
   cache-control: public, max-age=2592000
+
+/.well-known/traffic-advice
+  content-type: application/trafficadvice+json
