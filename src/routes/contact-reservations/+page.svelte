@@ -2,7 +2,7 @@
 	<title>Contact & Reservations | Pachas Restaurant Pretoria</title>
 	<meta
 		name="description"
-		content="Make a reservation at Pachas Restaurant. Located at The Club Retail, 22 Dely Road, Hazelwood. Call 012 460 5063."
+		content="Make a reservation at Pachas Restaurant, The Club Retail, 22 Dely Road, Hazelwood. Kitchen open Monday to Saturday for lunch and dinner, Sunday for lunch. Call 012 460 5063."
 	/>
 	<link rel="canonical" href="https://pachas.co.za/contact-reservations" />
 </svelte:head>
@@ -77,6 +77,26 @@
 			</section>
 
 			<div class="space-y-6">
+				<section class="card">
+					<h2 class="section-subheading">Kitchen Hours</h2>
+					<dl class="space-y-3 text-gray-700">
+						<div class="flex items-baseline justify-between gap-4 border-b border-gray-100 pb-3">
+							<dt class="font-semibold">Monday to Saturday</dt>
+							<dd class="text-right">
+								<span class="block">Lunch 11:30 – 14:30</span>
+								<span class="block">Dinner 17:30 – 20:30</span>
+							</dd>
+						</div>
+						<div class="flex items-baseline justify-between gap-4">
+							<dt class="font-semibold">Sunday</dt>
+							<dd class="text-right">Lunch 11:30 – 14:30</dd>
+						</div>
+					</dl>
+					<div class="mt-4 text-sm text-gray-600 italic">
+						These are kitchen times. Once you're seated there's no rush, so stay and enjoy your table.
+					</div>
+				</section>
+
 				<section class="card">
 					<h2 class="section-subheading">Contact & Bookings</h2>
 					<ul class="mb-6 space-y-4 text-gray-700">
@@ -167,7 +187,7 @@
 						<span class="font-semibold">
 							Planning an Event?
 							<br />
-							Book early for year-end functions/celebrations. Set menus available.
+							Set menus are available for functions and celebrations. Book early to secure your date.
 							<em class="mt-1 block">Thank you to our loyal clients!</em>
 						</span>
 					</div>

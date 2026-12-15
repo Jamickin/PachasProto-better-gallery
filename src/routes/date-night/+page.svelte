@@ -9,6 +9,11 @@
 		content="Date Night at Pachas Restaurant in Pretoria, every Monday and Tuesday: Prosecco on arrival, a starter, a choice of main and a choice of dessert for {event.price} {event.priceBasis}."
 	/>
 	<link rel="canonical" href="https://pachas.co.za/date-night" />
+	<meta property="og:title" content="{event.title}" />
+	<meta
+		property="og:description"
+		content="Every Monday and Tuesday: Prosecco on arrival, a starter, a choice of main and a choice of dessert for {event.price} {event.priceBasis}."
+	/>
 </svelte:head>
 
 <section class="panel mx-auto max-w-3xl md:px-12 md:pt-8 md:pb-12">
@@ -75,7 +80,7 @@
 		</div>
 		<p class="text-small mt-4">
 			Or see our <a href="/contact-reservations" class="text-rose-700 underline hover:text-rose-500"
-				>contact details and trading hours</a
+				>contact details and kitchen hours</a
 			>.
 		</p>
 	</div>

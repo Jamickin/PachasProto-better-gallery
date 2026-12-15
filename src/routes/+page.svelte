@@ -10,6 +10,11 @@
 		content="Fine dining restaurant in Pretoria offering premium steaks, fresh seafood, and South African cuisine. Private function rooms available. Est. 1985."
 	/>
 	<link rel="canonical" href="https://pachas.co.za/" />
+	<meta property="og:title" content="Pachas Restaurant | Fine Dining in Pretoria" />
+	<meta
+		property="og:description"
+		content="Premium steaks, fresh seafood and South African cuisine in Hazelwood, Pretoria. Est. 1985."
+	/>
 	<link rel="preload" as="image" href="/images/brand/pachas-cherries-sm.webp" fetchpriority="high" />
 </svelte:head>
 
@@ -22,7 +27,7 @@
 	<div
 		class="max-md:overflow-hidden max-md:rounded-lg max-md:border-l-4 max-md:border-rose-500 max-md:bg-white max-md:shadow-md"
 	>
-	<div class="flex h-72 justify-center gap-4 overflow-hidden md:rounded-t-lg">
+	<div class="flex h-72 justify-center gap-4 overflow-hidden md:rounded-t-lg max-md:[&>picture]:contents">
 		<enhanced:img
 			src="../lib/images/food/Dessert_Top.jpg"
 			alt="Assorted desserts at Pachas Restaurant"

@@ -11,6 +11,10 @@
 	let { children } = $props();
 
 	let isAdmin = $derived($page.url.pathname.startsWith('/admin'));
+	let shareImage = $derived(
+		'https://pachas.co.za/images/share/' +
+			($page.url.pathname.startsWith('/date-night') ? 'date-night-share.jpg' : 'pachas-share.jpg')
+	);
 	// On the homepage the header shows only the wordmark and runs straight into the cherries hero
 	let isHome = $derived($page.url.pathname === '/');
 	let scrolled = $state(false);
@@ -24,6 +28,15 @@
 
 <svelte:head>
 	{#if !isAdmin}
+		<meta property="og:site_name" content="Pachas Restaurant" />
+		<meta property="og:type" content="website" />
+		<meta property="og:locale" content="en_ZA" />
+		<meta property="og:url" content={'https://pachas.co.za' + $page.url.pathname} />
+		<meta property="og:image" content={shareImage} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:image:alt" content="Pachas Restaurant" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<script type="application/ld+json">
 			{
 				"@context": "https://schema.org",
@@ -47,7 +60,7 @@
 				"url": "https://pachas.co.za",
 				"servesCuisine": ["South African", "Steakhouse", "Seafood"],
 				"priceRange": "$$$$",
-				"openingHours": "Mo-Sa 12:00-22:00"
+				"openingHours": ["Mo-Sa 11:30-14:30", "Mo-Sa 17:30-20:30", "Su 11:30-14:30"]
 			}
 		</script>
 	{/if}
