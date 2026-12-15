@@ -1,9 +1,10 @@
-<!doctype html><html><body style="margin:0;font:12px monospace">
-<iframe id="f" src="/" style="width:360px;height:700px;border:0"></iframe>
-<pre id="o"></pre>
+<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0;font:12px monospace">
+<iframe id="f" style="width:360px;height:700px;border:0"></iframe>
+<pre id="o" style="white-space:pre-wrap"></pre>
 <script>
-f.onload=()=>setTimeout(()=>{const d=f.contentDocument;const s=d.querySelector('.photo-strip');let out=[];
-let e=s;while(e&&e!==d.body){const r=e.getBoundingClientRect();const cs=f.contentWindow.getComputedStyle(e);out.push(e.tagName+'.'+(e.className.baseVal??e.className).slice(0,60)+' x='+r.x.toFixed(0)+' w='+r.width.toFixed(0)+' disp='+cs.display+' pad='+cs.padding+' mar='+cs.margin);e=e.parentElement;}
-s.querySelectorAll('img,picture').forEach(i=>{const r=i.getBoundingClientRect();const cs=f.contentWindow.getComputedStyle(i);out.push('  '+i.tagName+' x='+r.x.toFixed(0)+' w='+r.width.toFixed(0)+' disp='+cs.display+' width='+cs.width+' maxw='+cs.maxWidth+' tf='+cs.transform)});
-o.textContent=out.join('\n')},1500)
+fetch('/',{cache:'no-store'}).then(r=>r.text()).then(html=>{f.srcdoc=html.replace('<head>','<head><base href="'+location.origin+'/">');
+f.onload=()=>setTimeout(()=>{const d=f.contentDocument;const w=f.contentWindow;const s=d.querySelector('.photo-strip');let out=['strip found: '+!!s];
+let e=s;while(e&&e!==d.body){const r=e.getBoundingClientRect();const cs=w.getComputedStyle(e);out.push(e.tagName+' ['+String(e.className).slice(0,70)+'] x='+r.x.toFixed(0)+' w='+r.width.toFixed(0)+' disp='+cs.display+' pad='+cs.padding+' mar='+cs.margin);e=e.parentElement;}
+s.querySelectorAll('img,picture').forEach(i=>{const r=i.getBoundingClientRect();const cs=w.getComputedStyle(i);out.push('  '+i.tagName+' x='+r.x.toFixed(0)+' w='+r.width.toFixed(0)+' disp='+cs.display+' width='+cs.width+' maxw='+cs.maxWidth+' tf='+cs.transform+' flex='+cs.flex)});
+o.textContent=out.join('\n')},2000)});
 </script></body></html>
