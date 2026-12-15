@@ -80,16 +80,16 @@
 				<section class="card">
 					<h2 class="section-subheading">Kitchen Hours</h2>
 					<dl class="space-y-3 text-gray-700">
-						<div class="flex items-baseline justify-between gap-4 border-b border-gray-100 pb-3">
+						<div class="hours-row border-b border-gray-100 pb-3">
 							<dt class="font-semibold">Monday to Saturday</dt>
-							<dd class="text-right">
-								<span class="block">Lunch 11:30 – 14:30</span>
-								<span class="block">Dinner 17:30 – 20:30</span>
+							<dd class="hours-times">
+								<span class="block whitespace-nowrap">Lunch 11:30 – 14:30</span>
+								<span class="block whitespace-nowrap">Dinner 17:30 – 20:30</span>
 							</dd>
 						</div>
-						<div class="flex items-baseline justify-between gap-4">
+						<div class="hours-row">
 							<dt class="font-semibold">Sunday</dt>
-							<dd class="text-right">Lunch 11:30 – 14:30</dd>
+							<dd class="hours-times whitespace-nowrap">Lunch 11:30 – 14:30</dd>
 						</div>
 					</dl>
 					<div class="mt-4 text-sm text-gray-600 italic">
@@ -196,3 +196,20 @@
 		</div>
 	</div>
 </section>
+
+<style>
+	/* Phones: day on its own line with the times under it, so a time never breaks.
+	   Wider screens: day on the left, times on the right. */
+	.hours-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		justify-content: space-between;
+		column-gap: 1rem;
+		row-gap: 0.25rem;
+	}
+	.hours-times {
+		margin-left: auto;
+		text-align: right;
+	}
+</style>
