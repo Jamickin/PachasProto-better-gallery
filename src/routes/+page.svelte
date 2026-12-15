@@ -27,7 +27,7 @@
 	<div
 		class="max-md:overflow-hidden max-md:rounded-lg max-md:border-l-4 max-md:border-rose-500 max-md:bg-white max-md:shadow-md"
 	>
-	<div class="flex h-72 justify-center gap-4 overflow-hidden md:rounded-t-lg max-md:[&>picture]:contents">
+	<div class="flex h-72 justify-center gap-4 overflow-hidden md:rounded-t-lg photo-strip">
 		<enhanced:img
 			src="../lib/images/food/Dessert_Top.jpg"
 			alt="Assorted desserts at Pachas Restaurant"
@@ -208,3 +208,13 @@
 </section>
 
 <!-- <Testimonials /> -->
+
+<style>
+	/* enhanced:img wraps each photo in a <picture>. On phones, let the img itself be the
+	   flex item so the one visible photo (the steak) fills the card's width. */
+	@media (max-width: 47.99rem) {
+		.photo-strip :global(picture) {
+			display: contents;
+		}
+	}
+</style>
