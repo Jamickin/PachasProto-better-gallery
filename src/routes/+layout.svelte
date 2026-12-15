@@ -51,7 +51,7 @@
 
 {#if !isAdmin}
 	<header class="max-md:hidden"><Topbar></Topbar></header>
-	<header class="fixed top-0 left-0 z-30 w-full bg-slate-50 py-3 shadow-sm min-md:hidden">
+	<header class="fixed top-0 left-0 z-30 w-full bg-white py-3 shadow-sm min-md:hidden">
 		<a href="/" class="block text-center transition-transform duration-300 hover:scale-105">
 			<img
 				class="mx-auto h-14 object-contain"
