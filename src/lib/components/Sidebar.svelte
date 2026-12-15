@@ -134,7 +134,7 @@
 
 			<a
 				on:click={closeSidebar}
-				href="/dinner-night"
+				href="/date-night"
 				class="group flex items-center justify-center rounded-lg px-4 py-3 text-gray-700 no-underline transition-all duration-200 hover:bg-white hover:text-rose-600 hover:shadow-md"
 			>
 				<div class="flex items-center">
@@ -151,7 +151,7 @@
 							d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
 						></path>
 					</svg>
-					<span class="ml-3 font-medium">Dinner Night</span>
+					<span class="ml-3 font-medium">Date Night</span>
 				</div>
 			</a>
 

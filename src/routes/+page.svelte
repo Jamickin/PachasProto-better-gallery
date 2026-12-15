@@ -1,6 +1,6 @@
 <script>
 	import Testimonials from '$lib/components/Testimonials.svelte';
-	import DinnerNightBanner from '$lib/components/DinnerNightBanner.svelte';
+	import DateNightBanner from '$lib/components/DateNightBanner.svelte';
 </script>
 
 <svelte:head>
@@ -53,7 +53,7 @@
 		</p>
 	</div>
 
-	<!-- Award Announcement Banner, leading into the dinner night feature -->
+	<!-- Award Announcement Banner, leading into the Date Night feature -->
 	<section
 		class="mx-auto my-8 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-5 ring-1 shadow-lg ring-rose-100 sm:p-8"
 	>
@@ -93,8 +93,8 @@
 			<p class="mt-6 text-lg text-gray-700">Thank you for voting us your favourites ❤️</p>
 		</div>
 
-		<!-- Dinner night feature (details live in src/lib/dinnerNight.js) -->
-		<DinnerNightBanner />
+		<!-- Date Night feature (details live in src/lib/dateNight.js) -->
+		<DateNightBanner />
 	</section>
 
 	<section class="rounded-lg p-6">

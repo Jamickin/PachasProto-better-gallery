@@ -1,0 +1,38 @@
+<script>
+	import { dateNight as event } from '$lib/dateNight.js';
+</script>
+
+<!-- Date Night feature. Sits inside the homepage award banner ("Best Romantic 2026") and
+     links to /date-night for the full details. A div, not a <section>: the unlayered
+     `section` rule in app.css would override bg-white. -->
+<div
+	role="region"
+	aria-labelledby="date-night-banner-title"
+	class="mt-8 rounded-lg border-l-4 border-rose-500 bg-white p-5 text-center shadow-md sm:p-8"
+>
+	<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">{event.when}</p>
+
+	<h3 id="date-night-banner-title" class="mt-2 text-2xl font-semibold text-gray-800">
+		Celebrate with us at Date Night
+	</h3>
+
+	<ul class="mt-5 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:justify-center">
+		{#each event.includes as item}
+			<li
+				class="rounded-full bg-rose-50 px-4 py-2 text-sm font-medium text-rose-800 ring-1 ring-rose-100"
+			>
+				{item}
+			</li>
+		{/each}
+	</ul>
+
+	<p class="mt-5 text-gray-700">
+		<span class="text-3xl font-bold text-rose-700">{event.price}</span>
+		<span class="ml-1">{event.priceBasis}</span>
+	</p>
+
+	<div class="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center">
+		<a href="/date-night" class="btn btn-primary no-underline">See the details</a>
+		<a href={event.phoneHref} class="btn btn-secondary no-underline">Call to book</a>
+	</div>
+</div>
