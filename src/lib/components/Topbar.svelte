@@ -2,6 +2,9 @@
 	import { onMount, onDestroy } from 'svelte';
 	import { browser } from '$app/environment';
 
+	// home: show only the wordmark; the cherries become the hero below the header
+	let { home = false } = $props();
+
 	const SCROLL_DELTA_THRESHOLD = 5;
 
 	let hideTitle = $state(false);
@@ -49,10 +52,10 @@
 		<a href="/" class="block transition duration-300 hover:scale-105">
 			<img
 				class="h-28 object-contain md:h-36"
-				src="/pachas_logo.jpg"
+				src={home ? '/images/brand/wordmark.webp' : '/pachas_logo.jpg'}
 				alt="Pachas Restaurant Logo"
-				width="1000"
-				height="397"
+				width={home ? 558 : 1000}
+				height={home ? 255 : 397}
 			/>
 		</a>
 	</div>

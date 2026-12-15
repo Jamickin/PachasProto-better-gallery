@@ -5,11 +5,15 @@
 	import { trackPageview } from '$lib/analytics.js';
 	import Sidebar from '$lib/components/Sidebar.svelte';
 	import Topbar from '$lib/components/Topbar.svelte';
+	import HomeHero from '$lib/components/HomeHero.svelte';
 	import '../app.css';
 
 	let { children } = $props();
 
 	let isAdmin = $derived($page.url.pathname.startsWith('/admin'));
+	// On the homepage the header shows only the wordmark and runs straight into the cherries hero
+	let isHome = $derived($page.url.pathname === '/');
+	let scrolled = $state(false);
 
 	afterNavigate(({ to }) => {
 		if (browser && to?.url) {
@@ -49,23 +53,30 @@
 	{/if}
 </svelte:head>
 
+<svelte:window onscroll={() => (scrolled = window.scrollY > 10)} />
+
 {#if !isAdmin}
-	<header class="max-md:hidden"><Topbar></Topbar></header>
-	<header class="fixed top-0 left-0 z-30 w-full bg-white py-3 shadow-sm min-md:hidden">
+	<header class="max-md:hidden"><Topbar home={isHome}></Topbar></header>
+	<header
+		class="fixed top-0 left-0 z-30 w-full bg-white py-3 transition-shadow min-md:hidden"
+		class:shadow-sm={!isHome || scrolled}
+	>
 		<a href="/" class="block text-center transition-transform duration-300 hover:scale-105">
 			<img
 				class="mx-auto h-14 object-contain"
-				src="/pachas_logo.jpg"
-				alt="logo"
-				width="1000"
-				height="397"
+				src={isHome ? '/images/brand/wordmark.webp' : '/pachas_logo.jpg'}
+				alt="Pachas Restaurant"
+				width={isHome ? 558 : 1000}
+				height={isHome ? 255 : 397}
 				fetchpriority="high"
 			/>
 		</a>
 	</header>
 	<div class="min-md:hidden"><Sidebar></Sidebar></div>
 
-	<main class="mt-68 mb-24 px-8 max-md:mt-24 max-md:px-4">
+	{#if isHome}<HomeHero />{/if}
+
+	<main class="mb-24 px-8 max-md:px-4 {isHome ? 'mt-12 md:mt-16' : 'mt-68 max-md:mt-24'}">
 		{@render children()}
 	</main>
 {:else}
