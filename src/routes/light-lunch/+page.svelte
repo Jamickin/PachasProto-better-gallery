@@ -113,8 +113,8 @@
 	</div>
 </div>
 
-<section class="panel max-md:py-2 md:py-16">
-	<div class="container mx-auto md:px-4">
+<section class="panel max-md:py-4 md:py-20">
+	<div class="container mx-auto md:px-8">
 		<div class="mb-12 text-center">
 			<h1 id="light-lunch" class="section-title">Light Lunch</h1>
 			<p class="section-subtitle">Enjoy our delightful light lunch options.</p>
@@ -125,7 +125,7 @@
 				<div class="text-xl text-gray-600">Loading light lunch menu...</div>
 			</div>
 		{:else}
-			<section class="grid grid-cols-1 gap-6 text-center md:grid-cols-2">
+			<section class="grid grid-cols-1 gap-8 text-center md:grid-cols-2">
 				{#each Object.keys(lightMenuData) as cuisine}
 					<div class="card" id={cuisine.toLowerCase().replace(/ /g, '-')}>
 						<h2

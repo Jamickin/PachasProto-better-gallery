@@ -22,8 +22,8 @@
 	<link rel="canonical" href="https://pachas.co.za/private-dining" />
 </svelte:head>
 
-<section class="panel max-md:py-2 md:py-16">
-	<div class="container mx-auto md:px-4">
+<section class="panel max-md:py-4 md:py-20">
+	<div class="container mx-auto md:px-8">
 		<div class="mb-12 text-center">
 			<h1 class="section-title">Set Menus</h1>
 			<p class="section-subtitle">Explore our curated set menu options.</p>

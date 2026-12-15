@@ -79,8 +79,8 @@
 	</div>
 {/if}
 
-<section class="panel max-md:py-2 md:py-16">
-	<div class="container mx-auto md:px-4">
+<section class="panel max-md:py-4 md:py-20">
+	<div class="container mx-auto md:px-8">
 		<div class="mb-12 text-center">
 			<h1 id="a-la-carte" class="section-title">À La Carte</h1>
 			<p class="section-subtitle">Explore our exquisite selection of dishes.</p>
@@ -98,7 +98,7 @@
 					>
 						{category}
 					</h2>
-					<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+					<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
 						{#each menuData[category]?.items || [] as item}
 							<div class="card hover-card">
 								<div class="text-lg font-semibold text-gray-800">

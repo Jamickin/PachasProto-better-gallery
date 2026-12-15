@@ -174,8 +174,8 @@
 	</div>
 {/if}
 
-<section class="panel max-md:py-2 md:py-16">
-	<div class="container mx-auto md:px-4">
+<section class="panel max-md:py-4 md:py-20">
+	<div class="container mx-auto md:px-8">
 		<!-- Enhanced Header Section -->
 		<div class="mb-16 text-center">
 			<h1 class="section-title">Wine Collection</h1>
@@ -286,7 +286,7 @@
 						{/if}
 					</div>
 
-					<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+					<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
 						{#each wineData[category]?.items || [] as wine}
 							<div
 								class="wine-card rounded-lg border border-gray-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"

@@ -11,7 +11,7 @@
 	<link rel="canonical" href="https://pachas.co.za/date-night" />
 </svelte:head>
 
-<section class="panel mx-auto max-w-3xl md:px-8 md:pb-8">
+<section class="panel mx-auto max-w-3xl md:px-12 md:pt-8 md:pb-12">
 	<div class="mb-8 pt-6 text-center">
 		<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">{event.when}</p>
 		<h1 class="section-title mt-2">{event.title}</h1>
@@ -27,7 +27,7 @@
 		/>
 	</div>
 
-	<div class="card-highlight mt-8">
+	<div class="card-highlight mt-10">
 		<dl class="grid grid-cols-1 gap-6 text-center sm:grid-cols-2">
 			<div>
 				<dt class="text-sm font-semibold tracking-wide text-gray-600 uppercase">When</dt>
@@ -66,7 +66,7 @@
 		</ul>
 	</div>
 
-	<div class="card mt-8 text-center">
+	<div class="card mt-10 text-center">
 		<h2 class="section-subheading">Book your table</h2>
 		<p class="mt-6">Booking ahead is recommended.</p>
 		<div class="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center">

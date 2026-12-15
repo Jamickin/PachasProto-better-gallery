@@ -26,16 +26,27 @@
 
 /*
  * Page background: a cool off-white with a faint branches-and-leaves pattern.
- * It replaced the wooden texture in December 2026. The pattern tiles and
- * scrolls with the page (no background-attachment: fixed), so nothing
- * rescales when a phone's address bar slides in and out.
+ * It replaced the wooden texture in December 2026. The leaves stay still while
+ * the page scrolls over them. That is done with a fixed layer behind the page,
+ * not background-attachment: fixed, which iOS Safari ignores. The layer is
+ * sized to the large viewport (100lvh) and the tile never scales, so nothing
+ * jumps when a phone's address bar slides in and out.
+ * The colour sits on html only: a body background would paint over the layer.
  */
-html,
-body {
+html {
 	background-color: #eef2f6;
 }
 
-body {
+body::before {
+	content: '';
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 100vh;
+	height: 100lvh;
+	z-index: -1;
+	pointer-events: none;
 	background-image: url('/images/background/leaves.svg');
 	background-repeat: repeat;
 	background-size: 560px 560px;
@@ -79,14 +90,14 @@ p {
 
 /* Section and Card System */
 section {
-	@apply mb-6 w-full;
+	@apply mb-10 w-full md:mb-12;
 }
 
 /*
  * Container system, phone-first. One layer of white boxes on every screen:
  * - Phones: the page wrapper (.panel) is see-through and adds no padding, so
  *   each card sits straight on the background with the same 16px page gutter
- *   and the same 20px of padding inside.
+ *   and the same 28px of padding inside (32px from md up).
  * - Tablet and desktop: .panel becomes the white rounded page sheet again,
  *   with the cards inside it.
  */
@@ -95,11 +106,11 @@ section {
 }
 
 .card {
-	@apply rounded-lg bg-white p-5 shadow-md md:p-6 transition-transform duration-300 hover:shadow-lg;
+	@apply rounded-lg bg-white p-7 shadow-md md:p-8 transition-transform duration-300 hover:shadow-lg;
 }
 
 .card-highlight {
-	@apply rounded-lg border-l-4 border-rose-500 bg-white p-5 shadow-lg md:p-6;
+	@apply rounded-lg border-l-4 border-rose-500 bg-white p-7 shadow-lg md:p-8;
 }
 
 /* Utility Classes */

@@ -7,8 +7,8 @@
 	<link rel="canonical" href="https://pachas.co.za/contact-reservations" />
 </svelte:head>
 
-<section class="panel max-md:py-2 md:py-16">
-	<div class="container mx-auto md:px-4">
+<section class="panel max-md:py-4 md:py-20">
+	<div class="container mx-auto md:px-8">
 		<div class="mb-12 text-center">
 			<h1 class="section-title">Visit Pachas Restaurant</h1>
 			<p class="section-subtitle">Find us and plan your visit.</p>

@@ -8,7 +8,7 @@
 <div
 	role="region"
 	aria-labelledby="date-night-banner-title"
-	class="mt-8 bg-white p-5 text-center max-md:-mx-5 max-md:-mb-5 max-md:rounded-b-lg max-md:border-t-4 max-md:border-rose-500 md:rounded-lg md:border-l-4 md:border-rose-500 md:p-8 md:shadow-md"
+	class="mt-10 bg-white p-7 text-center max-md:-mx-7 max-md:-mb-7 max-md:rounded-b-lg max-md:border-t-4 max-md:border-rose-500 md:rounded-lg md:border-l-4 md:border-rose-500 md:p-10 md:shadow-md"
 >
 	<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">{event.when}</p>
 

@@ -15,7 +15,7 @@
 <h1 class="sr-only">Pachas Restaurant | Fine Dining Steakhouse & Seafood in Pretoria</h1>
 
 <section
-	class="panel relative mx-auto max-w-6xl md:overflow-hidden md:border-l-4 md:border-rose-500 md:pt-12 md:shadow-xl"
+	class="panel relative mx-auto max-w-6xl md:overflow-hidden md:border-l-4 md:border-rose-500 md:pt-16 md:pb-6 md:shadow-xl"
 >
 	<!-- On phones the photo and virtual tour line form their own card -->
 	<div
@@ -40,7 +40,7 @@
 		/>
 	</div>
 
-	<div class="p-4 text-center md:rounded-b-lg md:pl-5 md:shadow-sm">
+	<div class="p-6 text-center md:rounded-b-lg md:pl-5 md:shadow-sm">
 		<p class="m-0 text-gray-700">
 			Take a Virtual Tour
 			<a
@@ -60,7 +60,7 @@
 
 	<!-- Award Announcement Banner, leading into the Date Night feature -->
 	<section
-		class="mx-auto my-8 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-5 ring-1 shadow-lg ring-rose-100 md:p-8"
+		class="mx-auto my-10 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-7 ring-1 shadow-lg ring-rose-100 md:my-14 md:p-12"
 	>
 		<div class="text-center">
 			<!-- Decorative top accent -->
@@ -102,7 +102,7 @@
 		<DateNightBanner />
 	</section>
 
-	<section class="rounded-lg p-5 max-md:bg-white max-md:shadow-md md:p-6">
+	<section class="rounded-lg p-7 max-md:bg-white max-md:shadow-md md:p-10">
 		<h2 class="section-subheading text-center">What We Offer</h2>
 		<ul class="mt-6 space-y-4 text-gray-700">
 			<li class="list-item">
@@ -152,7 +152,7 @@
 	</section>
 
 	<!-- Elegant Heritage Section -->
-	<section class="rounded-lg p-5 max-md:bg-white max-md:shadow-md md:p-6">
+	<section class="rounded-lg p-7 max-md:bg-white max-md:shadow-md md:p-10">
 		<!-- Main Title -->
 		<h2 class="section-subheading text-center text-2xl">A Legacy of Excellence</h2>
 
@@ -173,7 +173,7 @@
 				founding partners.
 			</p>
 
-			<div class="mt-6 rounded-lg bg-gray-50 p-4 md:p-6">
+			<div class="mt-8 rounded-lg bg-gray-50 p-5 md:p-8">
 				<p class="mb-2 font-medium text-gray-800">
 					<span class="text-rose-700">Jan Willem Pont</span> and
 					<span class="text-rose-700">Andreas Henrich</span>
