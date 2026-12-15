@@ -53,12 +53,9 @@
 		</p>
 	</div>
 
-	<!-- Dinner night feature (details live in src/lib/dinnerNight.js) -->
-	<DinnerNightBanner />
-
-	<!-- Award Announcement Banner -->
+	<!-- Award Announcement Banner, leading into the dinner night feature -->
 	<section
-		class="mx-auto my-8 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-8 ring-1 shadow-lg ring-rose-100"
+		class="mx-auto my-8 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-5 ring-1 shadow-lg ring-rose-100 sm:p-8"
 	>
 		<div class="text-center">
 			<!-- Decorative top accent -->
@@ -95,6 +92,9 @@
 			<!-- Thank you message -->
 			<p class="mt-6 text-lg text-gray-700">Thank you for voting us your favourites ❤️</p>
 		</div>
+
+		<!-- Dinner night feature (details live in src/lib/dinnerNight.js) -->
+		<DinnerNightBanner />
 	</section>
 
 	<section class="rounded-lg p-6">

@@ -13,9 +13,12 @@
 
 <section class="mx-auto max-w-3xl">
 	<div class="mb-8 text-center">
-		<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">Upcoming event</p>
+		<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">
+			{event.urgency ?? 'Upcoming event'}
+		</p>
 		<h1 class="section-title mt-2">{event.title}</h1>
-		<p class="section-subtitle mt-4">{event.tagline}</p>
+		<p class="mt-4 mb-2 text-gray-600">{event.tagline}</p>
+		<p class="mb-8 text-sm text-gray-600">From Pretoria's Best Romantic restaurant of 2026.</p>
 	</div>
 
 	<div class="overflow-hidden rounded-lg shadow-lg">

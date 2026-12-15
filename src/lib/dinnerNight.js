@@ -6,6 +6,7 @@
 // Fill these in (and check the marker is gone) before this goes live.
 export const dinnerNight = {
 	title: 'Dinner Night at Pachas',
+	urgency: 'Limited time only, before Christmas',
 	tagline: 'An evening of bubbles, a beautiful main and something sweet to finish.',
 	date: null, // TBC: e.g. 'Friday, 23 January 2027'
 	time: null, // TBC: e.g. 'From 18:30'

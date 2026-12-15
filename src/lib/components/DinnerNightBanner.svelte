@@ -2,18 +2,21 @@
 	import { dinnerNight as event } from '$lib/dinnerNight.js';
 </script>
 
-<!-- Homepage feature for the dinner night. Links to /dinner-night for the full details.
-     A div, not a <section>: the unlayered `section` rule in app.css would override bg-white. -->
+<!-- Dinner night feature. Sits inside the homepage award banner ("Best Romantic 2026") and
+     links to /dinner-night for the full details. A div, not a <section>: the unlayered
+     `section` rule in app.css would override bg-white. -->
 <div
 	role="region"
 	aria-labelledby="dinner-night-banner-title"
-	class="mx-3 my-8 rounded-lg border-l-4 border-rose-500 bg-white p-6 text-center shadow-lg ring-1 ring-rose-100 sm:mx-6 sm:p-8"
+	class="mt-8 rounded-lg border-l-4 border-rose-500 bg-white p-5 text-center shadow-md sm:p-8"
 >
-	<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">Upcoming event</p>
+	{#if event.urgency}
+		<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">{event.urgency}</p>
+	{/if}
 
-	<h2 id="dinner-night-banner-title" class="mt-2 text-2xl font-semibold text-gray-800 sm:text-3xl">
-		{event.title}
-	</h2>
+	<h3 id="dinner-night-banner-title" class="mt-2 text-2xl font-semibold text-gray-800">
+		Celebrate with us at our Dinner Night
+	</h3>
 
 	<p class="mt-2 text-gray-700">
 		{#if event.date}
