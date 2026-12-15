@@ -79,8 +79,8 @@
 	</div>
 {/if}
 
-<section class="py-16">
-	<div class="container mx-auto px-4">
+<section class="panel max-md:py-2 md:py-16">
+	<div class="container mx-auto md:px-4">
 		<div class="mb-12 text-center">
 			<h1 id="a-la-carte" class="section-title">À La Carte</h1>
 			<p class="section-subtitle">Explore our exquisite selection of dishes.</p>

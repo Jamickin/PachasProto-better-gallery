@@ -11,7 +11,7 @@
 	<link rel="canonical" href="https://pachas.co.za/date-night" />
 </svelte:head>
 
-<section class="mx-auto max-w-3xl">
+<section class="panel mx-auto max-w-3xl md:px-8 md:pb-8">
 	<div class="mb-8 pt-6 text-center">
 		<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">{event.when}</p>
 		<h1 class="section-title mt-2">{event.title}</h1>

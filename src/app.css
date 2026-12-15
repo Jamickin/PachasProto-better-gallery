@@ -25,13 +25,20 @@
 }
 
 /*
- * Page background: a cool off-white. It replaced the wooden texture in
- * December 2026. A flat colour never moves or rescales when a phone's address
- * bar slides in and out, so no special mobile handling is needed.
+ * Page background: a cool off-white with a faint branches-and-leaves pattern.
+ * It replaced the wooden texture in December 2026. The pattern tiles and
+ * scrolls with the page (no background-attachment: fixed), so nothing
+ * rescales when a phone's address bar slides in and out.
  */
 html,
 body {
 	background-color: #eef2f6;
+}
+
+body {
+	background-image: url('/images/background/leaves.svg');
+	background-repeat: repeat;
+	background-size: 560px 560px;
 }
 
 body {
@@ -72,15 +79,27 @@ p {
 
 /* Section and Card System */
 section {
-	@apply mb-6 w-full rounded-lg bg-white;
+	@apply mb-6 w-full;
+}
+
+/*
+ * Container system, phone-first. One layer of white boxes on every screen:
+ * - Phones: the page wrapper (.panel) is see-through and adds no padding, so
+ *   each card sits straight on the background with the same 16px page gutter
+ *   and the same 20px of padding inside.
+ * - Tablet and desktop: .panel becomes the white rounded page sheet again,
+ *   with the cards inside it.
+ */
+.panel {
+	@apply md:rounded-lg md:bg-white md:shadow-sm;
 }
 
 .card {
-	@apply rounded-lg bg-white p-6 shadow-md transition-transform duration-300 hover:shadow-lg;
+	@apply rounded-lg bg-white p-5 shadow-md md:p-6 transition-transform duration-300 hover:shadow-lg;
 }
 
 .card-highlight {
-	@apply rounded-lg border-l-4 border-rose-500 bg-white p-6 shadow-lg;
+	@apply rounded-lg border-l-4 border-rose-500 bg-white p-5 shadow-lg md:p-6;
 }
 
 /* Utility Classes */

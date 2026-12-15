@@ -174,8 +174,8 @@
 	</div>
 {/if}
 
-<section class="py-16">
-	<div class="container mx-auto px-4">
+<section class="panel max-md:py-2 md:py-16">
+	<div class="container mx-auto md:px-4">
 		<!-- Enhanced Header Section -->
 		<div class="mb-16 text-center">
 			<h1 class="section-title">Wine Collection</h1>

@@ -65,7 +65,7 @@
 	</header>
 	<div class="min-md:hidden"><Sidebar></Sidebar></div>
 
-	<main class="mt-68 mb-24 px-8 max-md:mt-24 max-md:px-6">
+	<main class="mt-68 mb-24 px-8 max-md:mt-24 max-md:px-4">
 		{@render children()}
 	</main>
 {:else}

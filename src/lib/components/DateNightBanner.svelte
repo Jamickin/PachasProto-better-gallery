@@ -3,12 +3,12 @@
 </script>
 
 <!-- Date Night feature. Sits inside the homepage award banner ("Best Romantic 2026") and
-     links to /date-night for the full details. A div, not a <section>: the unlayered
-     `section` rule in app.css would override bg-white. -->
+     links to /date-night for the full details. On phones it becomes the lower half of the
+     award card (negative margins match the card's p-5) so there is only one box. -->
 <div
 	role="region"
 	aria-labelledby="date-night-banner-title"
-	class="mt-8 rounded-lg border-l-4 border-rose-500 bg-white p-5 text-center shadow-md sm:p-8"
+	class="mt-8 bg-white p-5 text-center max-md:-mx-5 max-md:-mb-5 max-md:rounded-b-lg max-md:border-t-4 max-md:border-rose-500 md:rounded-lg md:border-l-4 md:border-rose-500 md:p-8 md:shadow-md"
 >
 	<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">{event.when}</p>
 

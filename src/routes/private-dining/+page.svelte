@@ -22,14 +22,14 @@
 	<link rel="canonical" href="https://pachas.co.za/private-dining" />
 </svelte:head>
 
-<section class="bg-gray-100 py-16">
-	<div class="container mx-auto px-4">
+<section class="panel max-md:py-2 md:py-16">
+	<div class="container mx-auto md:px-4">
 		<div class="mb-12 text-center">
 			<h1 class="section-title">Set Menus</h1>
 			<p class="section-subtitle">Explore our curated set menu options.</p>
 		</div>
 
-		<div class="px-4 md:px-12 lg:px-24 xl:px-36">
+		<div class="md:px-12 lg:px-24 xl:px-36">
 			{#if setMenuData['Set Menu Options']}
 				<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
 					{#each setMenuData['Set Menu Options'].menus as menu}
@@ -76,7 +76,7 @@
 			class="my-20 h-px w-full bg-gradient-to-r from-transparent via-rose-500 to-transparent"
 		></div>
 
-		<div class="px-4 md:px-12 lg:px-24 xl:px-36">
+		<div class="md:px-12 lg:px-24 xl:px-36">
 			<section class="card">
 				<h2 class="section-subheading">Function Rooms</h2>
 

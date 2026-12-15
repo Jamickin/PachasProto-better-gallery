@@ -95,8 +95,8 @@
 	<link rel="canonical" href="https://pachas.co.za/gallery" />
 </svelte:head>
 
-<section class="bg-gray-100 py-16">
-	<div class="container mx-auto px-4">
+<section class="panel max-md:py-2 md:py-16">
+	<div class="container mx-auto md:px-4">
 		<div class="mb-12 text-center">
 			<h1 class="section-title">Signature Drinks</h1>
 			<p class="section-subtitle">Explore our unique and refreshing drink creations.</p>

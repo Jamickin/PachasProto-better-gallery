@@ -15,9 +15,13 @@
 <h1 class="sr-only">Pachas Restaurant | Fine Dining Steakhouse & Seafood in Pretoria</h1>
 
 <section
-	class="relative mx-auto max-w-6xl overflow-hidden rounded-lg border-l-4 border-rose-500 pt-12 shadow-xl"
+	class="panel relative mx-auto max-w-6xl md:overflow-hidden md:border-l-4 md:border-rose-500 md:pt-12 md:shadow-xl"
 >
-	<div class="flex h-72 justify-center gap-4 overflow-hidden rounded-t-lg">
+	<!-- On phones the photo and virtual tour line form their own card -->
+	<div
+		class="max-md:overflow-hidden max-md:rounded-lg max-md:border-l-4 max-md:border-rose-500 max-md:bg-white max-md:shadow-md"
+	>
+	<div class="flex h-72 justify-center gap-4 overflow-hidden md:rounded-t-lg">
 		<enhanced:img
 			src="../lib/images/food/Dessert_Top.jpg"
 			alt="Assorted desserts at Pachas Restaurant"
@@ -27,7 +31,7 @@
 			src="../lib/images/food/steak.jpg"
 			alt="Grilled steak at Pachas Restaurant"
 			fetchpriority="high"
-			class="h-full rounded-t-lg object-cover transition-transform duration-300 hover:scale-105"
+			class="h-full object-cover transition-transform duration-300 hover:scale-105 max-md:w-full md:rounded-t-lg"
 		/>
 		<enhanced:img
 			src="../lib/images/food/Biltong_Filo.jpg"
@@ -36,7 +40,7 @@
 		/>
 	</div>
 
-	<div class="rounded-b-lg p-4 pl-5 text-center shadow-sm">
+	<div class="p-4 text-center md:rounded-b-lg md:pl-5 md:shadow-sm">
 		<p class="m-0 text-gray-700">
 			Take a Virtual Tour
 			<a
@@ -52,10 +56,11 @@
 			>
 		</p>
 	</div>
+	</div>
 
 	<!-- Award Announcement Banner, leading into the Date Night feature -->
 	<section
-		class="mx-auto my-8 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-5 ring-1 shadow-lg ring-rose-100 sm:p-8"
+		class="mx-auto my-8 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-5 ring-1 shadow-lg ring-rose-100 md:p-8"
 	>
 		<div class="text-center">
 			<!-- Decorative top accent -->
@@ -97,7 +102,7 @@
 		<DateNightBanner />
 	</section>
 
-	<section class="rounded-lg p-6">
+	<section class="rounded-lg p-5 max-md:bg-white max-md:shadow-md md:p-6">
 		<h2 class="section-subheading text-center">What We Offer</h2>
 		<ul class="mt-6 space-y-4 text-gray-700">
 			<li class="list-item">
@@ -147,7 +152,7 @@
 	</section>
 
 	<!-- Elegant Heritage Section -->
-	<section class="rounded-lg p-6">
+	<section class="rounded-lg p-5 max-md:bg-white max-md:shadow-md md:p-6">
 		<!-- Main Title -->
 		<h2 class="section-subheading text-center text-2xl">A Legacy of Excellence</h2>
 
@@ -168,7 +173,7 @@
 				founding partners.
 			</p>
 
-			<div class="mt-6 rounded-lg bg-gray-50 p-6">
+			<div class="mt-6 rounded-lg bg-gray-50 p-4 md:p-6">
 				<p class="mb-2 font-medium text-gray-800">
 					<span class="text-rose-700">Jan Willem Pont</span> and
 					<span class="text-rose-700">Andreas Henrich</span>
