@@ -30,10 +30,10 @@
 				: 'Please try again in a moment, or use one of these links.'}
 		</div>
 		<nav class="mt-8 grid grid-cols-2 gap-3" aria-label="Helpful links">
-			<a href="/" class="btn btn-primary">Home</a>
-			<a href="/menu" class="btn btn-secondary">Menu</a>
-			<a href="/date-night" class="btn btn-secondary">Date Night</a>
-			<a href="/contact-reservations" class="btn btn-secondary">Contact</a>
+			<a href="/" class="btn btn-primary no-underline">Home</a>
+			<a href="/menu" class="btn btn-secondary no-underline">Menu</a>
+			<a href="/date-night" class="btn btn-secondary no-underline">Date Night</a>
+			<a href="/contact-reservations" class="btn btn-secondary no-underline">Contact</a>
 		</nav>
 		<div class="mt-6 text-sm text-gray-600">
 			Or call us on
