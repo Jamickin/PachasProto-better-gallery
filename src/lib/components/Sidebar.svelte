@@ -81,9 +81,9 @@
 
 <!-- Updated Sidebar with responsive width -->
 <aside
-	class="sidebar fixed top-0 left-0 z-50 flex h-screen w-full transform flex-col bg-slate-50 shadow-2xl transition-transform duration-300 ease-in-out md:w-80 {!sidebarOpen
+	class="sidebar fixed top-0 left-0 z-50 flex h-screen w-full transform flex-col bg-slate-50 transition-transform duration-300 ease-in-out md:w-80 {!sidebarOpen
 		? 'translate-x-[-100%]'
-		: ''}"
+		: 'shadow-2xl'}"
 >
 	<!-- Header Section -->
 	<div class="border-b border-gray-200 bg-white p-6 shadow-sm">
