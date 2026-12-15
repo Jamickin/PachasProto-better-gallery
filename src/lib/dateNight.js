@@ -7,7 +7,7 @@ export const dateNight = {
 	tagline:
 		'Bubbles on arrival, three courses and someone special across the table. Every Monday and Tuesday.',
 	price: 'R850',
-	priceBasis: 'per person',
+	priceBasis: 'per couple',
 	includes: [
 		'A glass of Valdo Prosecco on arrival',
 		'A starter',
