@@ -40,17 +40,28 @@ body {
 		background: none;
 	}
 
+	/*
+	 * The wood sits on a fixed layer sized to the "large" viewport (100lvh),
+	 * which is the screen height with the browser's address bar hidden. That
+	 * height does not change when the bar slides in and out while scrolling,
+	 * so the image is never rescaled or moved. 100vh is the fallback for older
+	 * browsers, which treat 100vh the same way on phones.
+	 */
 	body::before {
 		content: '';
 		position: fixed;
 		top: 0;
 		left: 0;
 		width: 100%;
-		height: 100%;
+		height: 100vh;
+		height: 100lvh;
 		background-image: url('/resized/wooden texture.jpg');
 		background-repeat: no-repeat;
 		background-size: cover;
-		background-position: center center;
+		background-position: center top;
+		transform: translateZ(0);
+		will-change: transform;
+		pointer-events: none;
 		z-index: -1;
 	}
 }
