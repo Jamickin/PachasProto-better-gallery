@@ -24,46 +24,18 @@
 	scroll-behavior: smooth;
 }
 
+/*
+ * Page background: a cool off-white. It replaced the wooden texture in
+ * December 2026. A flat colour never moves or rescales when a phone's address
+ * bar slides in and out, so no special mobile handling is needed.
+ */
+html,
 body {
-	background-image: url('/resized/wooden texture.jpg');
-	background-repeat: no-repeat;
-	background-size: cover;
-	background-position: center center;
-	background-attachment: fixed;
-	@apply text-gray-700;
+	background-color: #eef2f6;
 }
 
-/* Mobile-specific background handling */
-@media (max-width: 767px) {
-	body {
-		/* Use a pseudo-element approach for better mobile compatibility */
-		background: none;
-	}
-
-	/*
-	 * The wood sits on a fixed layer sized to the "large" viewport (100lvh),
-	 * which is the screen height with the browser's address bar hidden. That
-	 * height does not change when the bar slides in and out while scrolling,
-	 * so the image is never rescaled or moved. 100vh is the fallback for older
-	 * browsers, which treat 100vh the same way on phones.
-	 */
-	body::before {
-		content: '';
-		position: fixed;
-		top: 0;
-		left: 0;
-		width: 100%;
-		height: 100vh;
-		height: 100lvh;
-		background-image: url('/resized/wooden texture.jpg');
-		background-repeat: no-repeat;
-		background-size: cover;
-		background-position: center top;
-		transform: translateZ(0);
-		will-change: transform;
-		pointer-events: none;
-		z-index: -1;
-	}
+body {
+	@apply text-gray-700;
 }
 
 @layer base {
@@ -100,7 +72,7 @@ p {
 
 /* Section and Card System */
 section {
-	@apply mb-6 w-full bg-slate-50;
+	@apply mb-6 w-full rounded-lg bg-white;
 }
 
 .card {
