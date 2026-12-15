@@ -1,5 +1,6 @@
 <script>
 	import Testimonials from '$lib/components/Testimonials.svelte';
+	import DinnerNightBanner from '$lib/components/DinnerNightBanner.svelte';
 </script>
 
 <svelte:head>
@@ -51,6 +52,9 @@
 			>
 		</p>
 	</div>
+
+	<!-- Dinner night feature (details live in src/lib/dinnerNight.js) -->
+	<DinnerNightBanner />
 
 	<!-- Award Announcement Banner -->
 	<section

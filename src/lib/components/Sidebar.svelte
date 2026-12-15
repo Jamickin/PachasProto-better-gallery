@@ -134,6 +134,29 @@
 
 			<a
 				on:click={closeSidebar}
+				href="/dinner-night"
+				class="group flex items-center justify-center rounded-lg px-4 py-3 text-gray-700 no-underline transition-all duration-200 hover:bg-white hover:text-rose-600 hover:shadow-md"
+			>
+				<div class="flex items-center">
+					<svg
+						class="h-5 w-5 text-rose-500 transition-colors group-hover:text-rose-500"
+						fill="none"
+						stroke="currentColor"
+						viewBox="0 0 24 24"
+					>
+						<path
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							stroke-width="2"
+							d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+						></path>
+					</svg>
+					<span class="ml-3 font-medium">Dinner Night</span>
+				</div>
+			</a>
+
+			<a
+				on:click={closeSidebar}
 				href="/menu"
 				class="group flex items-center justify-center rounded-lg px-4 py-3 text-gray-700 no-underline transition-all duration-200 hover:bg-white hover:text-rose-600 hover:shadow-md"
 			>
