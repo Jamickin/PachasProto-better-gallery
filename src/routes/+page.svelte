@@ -15,7 +15,7 @@
 <h1 class="sr-only">Pachas Restaurant | Fine Dining Steakhouse & Seafood in Pretoria</h1>
 
 <section
-	class="panel relative mx-auto max-w-6xl md:overflow-hidden md:border-l-4 md:border-rose-500 md:pt-16 md:pb-6 md:shadow-xl"
+	class="panel relative mx-auto max-w-6xl md:overflow-hidden md:border-l-4 md:border-rose-500 md:pt-6 md:pb-6 md:shadow-xl"
 >
 	<!-- On phones the photo and virtual tour line form their own card -->
 	<div
