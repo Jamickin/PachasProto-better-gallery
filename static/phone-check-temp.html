@@ -1,0 +1,12 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>phone check (temporary)</title>
+<style>body{margin:0;background:#888;font:14px sans-serif}.l{padding:6px}iframe{border:0;background:#fff;display:block}</style>
+</head><body>
+<div id="out"></div>
+<script>
+const jobs=[['/date-night',360,1900],['/date-night',390,1850],['/',360,2700],['/',390,2600]];
+(async()=>{for(const [path,w,h] of jobs){const r=await fetch(path);let html=await r.text();
+html=html.replace('<head>','<head><base href="'+location.origin+'/">').replace(/<script[\s\S]*?<\/script>/g,'');
+const l=document.createElement('div');l.className='l';l.textContent=path+' '+w;out.appendChild(l);
+const f=document.createElement('iframe');f.width=w;f.height=h;f.srcdoc=html;out.appendChild(f);}})();
+</script></body></html>

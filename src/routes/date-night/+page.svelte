@@ -19,11 +19,11 @@
 		<p class="mb-8 text-sm text-gray-600">From Pretoria's Best Romantic restaurant of 2026.</p>
 	</div>
 
-	<div class="overflow-hidden rounded-lg shadow-lg">
+	<div class="mx-auto max-w-xl rounded-lg bg-white p-3 shadow-md sm:p-4">
 		<enhanced:img
 			src="../../lib/images/food/Dessert_Top.jpg"
 			alt="Desserts at Pachas Restaurant"
-			class="h-56 w-full object-cover sm:h-72"
+			class="aspect-[4/3] w-full rounded-md object-cover"
 		/>
 	</div>
 
