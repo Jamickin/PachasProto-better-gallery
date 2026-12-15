@@ -9,10 +9,10 @@
 		<div class="cherry-glow" aria-hidden="true"></div>
 		<img
 			class="cherries relative w-44 md:w-60"
-			src="/images/brand/pachas-cherries.webp"
+			src="/images/brand/pachas-cherries-sm.webp"
 			alt="Pachas cherries"
-			width="650"
-			height="600"
+			width="400"
+			height="369"
 			fetchpriority="high"
 		/>
 		<div class="relative mt-6 text-sm font-semibold tracking-[0.25em] text-rose-700 uppercase">
@@ -51,6 +51,8 @@
 		background: radial-gradient(circle, rgb(244 63 94 / 0.1) 0%, rgb(244 63 94 / 0) 65%);
 	}
 	.cherries {
+		/* the image is on white (no alpha, ~9KB) so it loads fast; multiply lets the glow show through the white */
+		mix-blend-mode: multiply;
 		transform-origin: 62% 4%;
 		animation: sway 6s ease-in-out infinite;
 	}

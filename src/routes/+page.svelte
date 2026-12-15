@@ -10,6 +10,7 @@
 		content="Fine dining restaurant in Pretoria offering premium steaks, fresh seafood, and South African cuisine. Private function rooms available. Est. 1985."
 	/>
 	<link rel="canonical" href="https://pachas.co.za/" />
+	<link rel="preload" as="image" href="/images/brand/pachas-cherries-sm.webp" fetchpriority="high" />
 </svelte:head>
 
 <h1 class="sr-only">Pachas Restaurant | Fine Dining Steakhouse & Seafood in Pretoria</h1>
