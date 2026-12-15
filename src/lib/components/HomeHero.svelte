@@ -15,9 +15,10 @@
 			height="600"
 			fetchpriority="high"
 		/>
-		<p class="relative mt-6 text-xs font-semibold tracking-[0.3em] text-rose-700 uppercase">
-			Fine dining in Pretoria · Est. 1985
+		<p class="relative mt-6 text-sm font-semibold tracking-[0.25em] text-rose-700 uppercase">
+			Fine dining in Pretoria
 		</p>
+		<p class="relative mt-1 text-xs tracking-[0.3em] text-gray-600 uppercase">Est. 1985</p>
 		<div class="relative mt-6 flex flex-wrap justify-center gap-3">
 			<a
 				href="/menu"

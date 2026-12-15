@@ -54,7 +54,7 @@
 				class="h-28 object-contain md:h-36"
 				src={home ? '/images/brand/wordmark.webp' : '/pachas_logo.jpg'}
 				alt="Pachas Restaurant Logo"
-				width={home ? 558 : 1000}
+				width={home ? 628 : 1000}
 				height={home ? 255 : 397}
 			/>
 		</a>
