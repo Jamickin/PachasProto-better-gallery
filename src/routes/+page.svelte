@@ -222,6 +222,8 @@
 		.photo-strip :global(img) {
 			width: 100%;
 			max-width: none;
+			/* Keep the steak, not the wine glass, in the frame. */
+			object-position: 50% 80%;
 		}
 	}
 </style>
