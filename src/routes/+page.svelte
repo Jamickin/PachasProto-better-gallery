@@ -210,11 +210,18 @@
 <!-- <Testimonials /> -->
 
 <style>
-	/* enhanced:img wraps each photo in a <picture>. On phones, let the img itself be the
-	   flex item so the one visible photo (the steak) fills the card's width. */
+	/* enhanced:img wraps each photo in a <picture>. On phones the
+	   strip is a plain block and the one visible photo (the steak) fills the card's width. */
 	@media (max-width: 47.99rem) {
+		.photo-strip {
+			display: block;
+		}
 		.photo-strip :global(picture) {
 			display: contents;
+		}
+		.photo-strip :global(img) {
+			width: 100%;
+			max-width: none;
 		}
 	}
 </style>
