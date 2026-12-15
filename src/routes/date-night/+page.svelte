@@ -12,7 +12,7 @@
 </svelte:head>
 
 <section class="mx-auto max-w-3xl">
-	<div class="mb-8 text-center">
+	<div class="mb-8 pt-6 text-center">
 		<p class="text-xs font-semibold tracking-widest text-rose-700 uppercase">{event.when}</p>
 		<h1 class="section-title mt-2">{event.title}</h1>
 		<p class="mt-4 mb-2 text-gray-600">{event.tagline}</p>
