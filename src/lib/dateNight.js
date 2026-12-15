@@ -4,8 +4,7 @@
 export const dateNight = {
 	title: 'Date Night at Pachas',
 	when: 'Every Monday and Tuesday',
-	tagline:
-		'Bubbles on arrival, three courses and someone special across the table. Every Monday and Tuesday.',
+	tagline: 'Bubbles on arrival, three courses and someone special across the table.',
 	price: 'R850',
 	priceBasis: 'per couple',
 	includes: [
