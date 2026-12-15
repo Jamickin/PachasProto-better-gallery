@@ -64,7 +64,7 @@
 		<a href="/" class="block text-center transition-transform duration-300 hover:scale-105">
 			<img
 				class="mx-auto h-14 object-contain"
-				src={isHome ? '/images/brand/wordmark.webp' : '/pachas_logo.jpg'}
+				src={isHome ? '/images/brand/pachas-wordmark.webp' : '/pachas_logo.jpg'}
 				alt="Pachas Restaurant"
 				width={isHome ? 628 : 1000}
 				height={isHome ? 255 : 397}

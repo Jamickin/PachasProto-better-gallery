@@ -9,16 +9,16 @@
 		<div class="cherry-glow" aria-hidden="true"></div>
 		<img
 			class="cherries relative w-44 md:w-60"
-			src="/images/brand/cherries.webp"
+			src="/images/brand/pachas-cherries.webp"
 			alt="Pachas cherries"
 			width="650"
 			height="600"
 			fetchpriority="high"
 		/>
-		<p class="relative mt-6 text-sm font-semibold tracking-[0.25em] text-rose-700 uppercase">
+		<div class="relative mt-6 text-sm font-semibold tracking-[0.25em] text-rose-700 uppercase">
 			Fine dining in Pretoria
-		</p>
-		<p class="relative mt-1 text-xs tracking-[0.3em] text-gray-600 uppercase">Est. 1985</p>
+		</div>
+		<div class="relative mt-1 text-xs tracking-[0.3em] text-gray-600 uppercase">Est. 1985</div>
 		<div class="relative mt-6 flex flex-wrap justify-center gap-3">
 			<a
 				href="/menu"
