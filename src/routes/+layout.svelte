@@ -59,8 +59,7 @@
 				},
 				"url": "https://pachas.co.za",
 				"servesCuisine": ["South African", "Steakhouse", "Seafood"],
-				"priceRange": "$$$$",
-				"openingHours": ["Mo-Sa 11:30-14:30", "Mo-Sa 17:30-20:30", "Su 11:30-14:30"]
+				"priceRange": "$$$$"
 			}
 		</script>
 	{/if}

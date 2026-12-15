@@ -80,7 +80,7 @@
 		</div>
 		<p class="text-small mt-4">
 			Or see our <a href="/contact-reservations" class="text-rose-700 underline hover:text-rose-500"
-				>contact details and kitchen hours</a
+				>contact details</a
 			>.
 		</p>
 	</div>
