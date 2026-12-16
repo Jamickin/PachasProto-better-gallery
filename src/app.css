@@ -95,17 +95,16 @@ section {
 }
 
 /*
- * Container system, phone-first. One layer of white boxes on every screen:
- * - Phones: the page wrapper (.panel) is see-through and adds no padding, so
- *   each card sits straight on the background with the same 16px page gutter
- *   and the same 28px of padding inside (32px from md up).
- * - Tablet and desktop: .panel becomes the white rounded page sheet again,
- *   with the cards inside it.
+ * Container system, the same on every screen: one layer of white boxes.
+ * The page wrapper (.panel) is see-through and adds no padding, so each card
+ * sits straight on the leaf background with room around it: 28px of padding
+ * inside on phones, 32px from md up, and the section gap between cards.
+ * Tablet and desktop used to put the cards on a white page sheet; that layer
+ * was dropped on 16 Dec 2026 so desktop gets the same airy feel as phones.
  */
 .panel {
-	@apply md:rounded-lg md:bg-white md:shadow-sm;
+	@apply relative;
 }
-
 .card {
 	@apply rounded-lg bg-white p-7 shadow-md md:p-8 transition-transform duration-300 hover:shadow-lg;
 }

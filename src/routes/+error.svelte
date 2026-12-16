@@ -9,7 +9,7 @@
 	<meta name="robots" content="noindex" />
 </svelte:head>
 
-<section class="panel max-md:py-4 md:py-20">
+<section class="panel max-md:py-4 md:pt-4 md:pb-12">
 	<div class="card mx-auto max-w-xl text-center">
 		<img
 			src="/images/brand/pachas-cherries-sm.webp"
