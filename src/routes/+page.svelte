@@ -21,11 +21,11 @@
 <h1 class="sr-only">Pachas Restaurant | Fine Dining Steakhouse & Seafood in Pretoria</h1>
 
 <section
-	class="panel relative mx-auto max-w-6xl md:overflow-hidden md:border-l-4 md:border-rose-500 md:pt-6 md:pb-6 md:shadow-xl"
+	class="panel mx-auto max-w-6xl"
 >
-	<!-- On phones the photo and virtual tour line form their own card -->
+	<!-- The photos and virtual tour line form their own card -->
 	<div
-		class="max-md:overflow-hidden max-md:rounded-lg max-md:border-l-4 max-md:border-rose-500 max-md:bg-white max-md:shadow-md"
+		class="mb-10 overflow-hidden rounded-lg border-l-4 border-rose-500 bg-white shadow-md md:mb-12"
 	>
 	<div class="flex h-72 justify-center gap-4 overflow-hidden md:rounded-t-lg photo-strip">
 		<enhanced:img
@@ -46,7 +46,7 @@
 		/>
 	</div>
 
-	<div class="p-6 text-center md:rounded-b-lg md:pl-5 md:shadow-sm">
+	<div class="p-6 text-center md:p-8">
 		<p class="m-0 text-gray-700">
 			Take a Virtual Tour
 			<a
@@ -66,7 +66,7 @@
 
 	<!-- Award Announcement Banner, leading into the Date Night feature -->
 	<section
-		class="mx-auto my-10 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-7 ring-1 shadow-lg ring-rose-100 md:my-14 md:p-12"
+		class="mx-auto max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-7 ring-1 shadow-lg ring-rose-100 md:my-14 md:p-12"
 	>
 		<div class="text-center">
 			<!-- Decorative top accent -->
@@ -108,9 +108,9 @@
 		<DateNightBanner />
 	</section>
 
-	<section class="rounded-lg p-7 max-md:bg-white max-md:shadow-md md:p-10">
+	<section class="rounded-lg bg-white p-7 shadow-md md:p-12">
 		<h2 class="section-subheading text-center">What We Offer</h2>
-		<ul class="mt-6 space-y-4 text-gray-700">
+		<ul class="mt-6 space-y-4 text-gray-700 md:mx-auto md:w-fit">
 			<li class="list-item">
 				<svg
 					class="list-item-icon"
@@ -158,7 +158,7 @@
 	</section>
 
 	<!-- Elegant Heritage Section -->
-	<section class="rounded-lg p-7 max-md:bg-white max-md:shadow-md md:p-10">
+	<section class="rounded-lg bg-white p-7 shadow-md md:p-12">
 		<!-- Main Title -->
 		<h2 class="section-subheading text-center text-2xl">A Legacy of Excellence</h2>
 
