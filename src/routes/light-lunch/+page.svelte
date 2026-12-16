@@ -45,8 +45,8 @@
 
 <!-- Mobile Navigation Bar -->
 {#if lightMenuCategories.length > 0}
-	<div class="sticky top-20 z-40 border-b border-gray-200 bg-white shadow-md md:hidden">
-		<div class="px-12 py-3">
+	<div class="sticky top-20 z-40 rounded-lg bg-white shadow-md md:hidden">
+		<div class="p-3">
 			<button
 				class="flex w-full items-center justify-between rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 transition-colors hover:bg-rose-100"
 				on:click={toggleMobileNav}
@@ -113,8 +113,8 @@
 	</div>
 </div>
 
-<section class="py-16">
-	<div class="container mx-auto px-4">
+<section class="panel max-md:py-4 md:py-20">
+	<div class="container mx-auto md:px-8">
 		<div class="mb-12 text-center">
 			<h1 id="light-lunch" class="section-title">Light Lunch</h1>
 			<p class="section-subtitle">Enjoy our delightful light lunch options.</p>
@@ -125,7 +125,7 @@
 				<div class="text-xl text-gray-600">Loading light lunch menu...</div>
 			</div>
 		{:else}
-			<section class="grid grid-cols-1 gap-6 text-center md:grid-cols-2">
+			<section class="grid grid-cols-1 gap-8 text-center md:grid-cols-2">
 				{#each Object.keys(lightMenuData) as cuisine}
 					<div class="card" id={cuisine.toLowerCase().replace(/ /g, '-')}>
 						<h2

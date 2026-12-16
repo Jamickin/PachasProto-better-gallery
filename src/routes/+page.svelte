@@ -1,5 +1,6 @@
 <script>
 	import Testimonials from '$lib/components/Testimonials.svelte';
+	import DateNightBanner from '$lib/components/DateNightBanner.svelte';
 </script>
 
 <svelte:head>
@@ -9,14 +10,24 @@
 		content="Fine dining restaurant in Pretoria offering premium steaks, fresh seafood, and South African cuisine. Private function rooms available. Est. 1985."
 	/>
 	<link rel="canonical" href="https://pachas.co.za/" />
+	<meta property="og:title" content="Pachas Restaurant | Fine Dining in Pretoria" />
+	<meta
+		property="og:description"
+		content="Premium steaks, fresh seafood and South African cuisine in Hazelwood, Pretoria. Est. 1985."
+	/>
+	<link rel="preload" as="image" href="/images/brand/pachas-cherries-sm.webp" fetchpriority="high" />
 </svelte:head>
 
 <h1 class="sr-only">Pachas Restaurant | Fine Dining Steakhouse & Seafood in Pretoria</h1>
 
 <section
-	class="relative mx-auto max-w-6xl overflow-hidden rounded-lg border-l-4 border-rose-500 pt-12 shadow-xl"
+	class="panel relative mx-auto max-w-6xl md:overflow-hidden md:border-l-4 md:border-rose-500 md:pt-6 md:pb-6 md:shadow-xl"
 >
-	<div class="flex h-72 justify-center gap-4 overflow-hidden rounded-t-lg">
+	<!-- On phones the photo and virtual tour line form their own card -->
+	<div
+		class="max-md:overflow-hidden max-md:rounded-lg max-md:border-l-4 max-md:border-rose-500 max-md:bg-white max-md:shadow-md"
+	>
+	<div class="flex h-72 justify-center gap-4 overflow-hidden md:rounded-t-lg photo-strip">
 		<enhanced:img
 			src="../lib/images/food/Dessert_Top.jpg"
 			alt="Assorted desserts at Pachas Restaurant"
@@ -26,7 +37,7 @@
 			src="../lib/images/food/steak.jpg"
 			alt="Grilled steak at Pachas Restaurant"
 			fetchpriority="high"
-			class="h-full rounded-t-lg object-cover transition-transform duration-300 hover:scale-105"
+			class="h-full object-cover transition-transform duration-300 hover:scale-105 max-md:w-full md:rounded-t-lg"
 		/>
 		<enhanced:img
 			src="../lib/images/food/Biltong_Filo.jpg"
@@ -35,7 +46,7 @@
 		/>
 	</div>
 
-	<div class="rounded-b-lg p-4 pl-5 text-center shadow-sm">
+	<div class="p-6 text-center md:rounded-b-lg md:pl-5 md:shadow-sm">
 		<p class="m-0 text-gray-700">
 			Take a Virtual Tour
 			<a
@@ -51,10 +62,11 @@
 			>
 		</p>
 	</div>
+	</div>
 
-	<!-- Award Announcement Banner -->
+	<!-- Award Announcement Banner, leading into the Date Night feature -->
 	<section
-		class="mx-auto my-8 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-8 ring-1 shadow-lg ring-rose-100"
+		class="mx-auto my-10 max-w-6xl rounded-lg bg-gradient-to-r from-rose-50 to-pink-50 p-7 ring-1 shadow-lg ring-rose-100 md:my-14 md:p-12"
 	>
 		<div class="text-center">
 			<!-- Decorative top accent -->
@@ -91,9 +103,12 @@
 			<!-- Thank you message -->
 			<p class="mt-6 text-lg text-gray-700">Thank you for voting us your favourites ❤️</p>
 		</div>
+
+		<!-- Date Night feature (details live in src/lib/dateNight.js) -->
+		<DateNightBanner />
 	</section>
 
-	<section class="rounded-lg p-6">
+	<section class="rounded-lg p-7 max-md:bg-white max-md:shadow-md md:p-10">
 		<h2 class="section-subheading text-center">What We Offer</h2>
 		<ul class="mt-6 space-y-4 text-gray-700">
 			<li class="list-item">
@@ -143,7 +158,7 @@
 	</section>
 
 	<!-- Elegant Heritage Section -->
-	<section class="rounded-lg p-6">
+	<section class="rounded-lg p-7 max-md:bg-white max-md:shadow-md md:p-10">
 		<!-- Main Title -->
 		<h2 class="section-subheading text-center text-2xl">A Legacy of Excellence</h2>
 
@@ -164,7 +179,7 @@
 				founding partners.
 			</p>
 
-			<div class="mt-6 rounded-lg bg-gray-50 p-6">
+			<div class="mt-8 rounded-lg bg-gray-50 p-5 md:p-8">
 				<p class="mb-2 font-medium text-gray-800">
 					<span class="text-rose-700">Jan Willem Pont</span> and
 					<span class="text-rose-700">Andreas Henrich</span>
@@ -193,3 +208,22 @@
 </section>
 
 <!-- <Testimonials /> -->
+
+<style>
+	/* enhanced:img wraps each photo in a <picture>. On phones the
+	   strip is a plain block and the one visible photo (the steak) fills the card's width. */
+	@media (max-width: 47.99rem) {
+		.photo-strip {
+			display: block;
+		}
+		.photo-strip :global(picture) {
+			display: contents;
+		}
+		.photo-strip :global(img) {
+			width: 100%;
+			max-width: none;
+			/* Keep the steak, not the wine glass, in the frame. */
+			object-position: 50% 80%;
+		}
+	}
+</style>

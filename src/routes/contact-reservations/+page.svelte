@@ -7,8 +7,8 @@
 	<link rel="canonical" href="https://pachas.co.za/contact-reservations" />
 </svelte:head>
 
-<section class="bg-gray-100 py-16">
-	<div class="container mx-auto px-4">
+<section class="panel max-md:py-4 md:py-20">
+	<div class="container mx-auto md:px-8">
 		<div class="mb-12 text-center">
 			<h1 class="section-title">Visit Pachas Restaurant</h1>
 			<p class="section-subtitle">Find us and plan your visit.</p>
@@ -167,7 +167,7 @@
 						<span class="font-semibold">
 							Planning an Event?
 							<br />
-							Book early for year-end functions/celebrations. Set menus available.
+							Set menus are available for functions and celebrations. Book early to secure your date.
 							<em class="mt-1 block">Thank you to our loyal clients!</em>
 						</span>
 					</div>
@@ -176,3 +176,4 @@
 		</div>
 	</div>
 </section>
+

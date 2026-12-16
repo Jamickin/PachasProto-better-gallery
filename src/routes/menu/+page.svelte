@@ -42,8 +42,8 @@
 
 <!-- Mobile Navigation Bar -->
 {#if aLaCarteCategories.length > 0}
-	<div class="sticky top-20 z-40 border-b border-gray-200 bg-white shadow-md md:hidden">
-		<div class="px-12 py-3">
+	<div class="sticky top-20 z-40 rounded-lg bg-white shadow-md md:hidden">
+		<div class="p-3">
 			<button
 				class="flex w-full items-center justify-between rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 transition-colors hover:bg-rose-100"
 				on:click={toggleMobileNav}
@@ -79,8 +79,8 @@
 	</div>
 {/if}
 
-<section class="py-16">
-	<div class="container mx-auto px-4">
+<section class="panel max-md:py-4 md:py-20">
+	<div class="container mx-auto md:px-8">
 		<div class="mb-12 text-center">
 			<h1 id="a-la-carte" class="section-title">À La Carte</h1>
 			<p class="section-subtitle">Explore our exquisite selection of dishes.</p>
@@ -98,7 +98,7 @@
 					>
 						{category}
 					</h2>
-					<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+					<div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
 						{#each menuData[category]?.items || [] as item}
 							<div class="card hover-card">
 								<div class="text-lg font-semibold text-gray-800">
