@@ -6,13 +6,13 @@
 	<title>{event.title} | Pachas Restaurant Pretoria</title>
 	<meta
 		name="description"
-		content="Date Night at Pachas Restaurant in Pretoria, every Monday and Tuesday: Prosecco on arrival, a starter, a choice of main and a choice of dessert for {event.price} {event.priceBasis}."
+		content="Date Night at Pachas Restaurant in Pretoria, every Monday and Tuesday: Prosecco on arrival, canapés to share, a choice of main and a choice of dessert for {event.price} {event.priceBasis}."
 	/>
 	<link rel="canonical" href="https://pachas.co.za/date-night" />
 	<meta property="og:title" content="{event.title}" />
 	<meta
 		property="og:description"
-		content="Every Monday and Tuesday: Prosecco on arrival, a starter, a choice of main and a choice of dessert for {event.price} {event.priceBasis}."
+		content="Every Monday and Tuesday: Prosecco on arrival, canapés to share, a choice of main and a choice of dessert for {event.price} {event.priceBasis}."
 	/>
 </svelte:head>
 

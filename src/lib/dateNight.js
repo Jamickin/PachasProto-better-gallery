@@ -9,7 +9,7 @@ export const dateNight = {
 	priceBasis: 'per couple',
 	includes: [
 		'A glass of Valdo Prosecco on arrival',
-		'A starter',
+		'A selection of canapés to share',
 		'Your choice of main',
 		'Your choice of dessert'
 	],
